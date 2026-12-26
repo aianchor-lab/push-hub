@@ -38,3 +38,6 @@ Use [template.md](template.md) for new records.
 | [0011](0011-client-keys-and-client-port.md) | Public client keys on a separate client port, without official SDKs | Accepted | 2026-11-18 |
 | [0012](0012-v1-quality-bar-and-test-strategy.md) | Quality bar and test strategy for v1.0 | Accepted | 2026-11-18 |
 | [0013](0013-dco-instead-of-cla.md) | Use the Developer Certificate of Origin instead of a CLA | Accepted | 2026-11-18 |
+| [0014](0014-mise-as-single-entry-point.md) | Use mise as the single entry point for tools, tasks, and git hooks | Accepted | 2026-11-21 |
+| [0015](0015-deterministic-checks-first-then-ai-review.md) | Prefer deterministic checks, and use AI review for judgment | Accepted | 2026-11-28 |
+| [0016](0016-merge-policy.md) | Auto-merge low-risk documentation changes, and widen the scope by evidence | Accepted | 2026-11-28 |
